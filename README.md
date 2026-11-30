@@ -1,13 +1,19 @@
 # hitandblow-server
 
-[BLE_HitAndBlow](https://github.com/hiromuota166/BLE_HitAndBlow) のバックエンド。Java 21 + Spring Boot + Gradle。
+Hit & Blow のバックエンド API。クライアントは iOS アプリ [BLE_HitAndBlow](https://github.com/hiromuota166/BLE_HitAndBlow)。
 
-**毎日約15分、手で書いて覚えるためのリポジトリ。**
+## 技術
 
-```
-Claude が issue を作る → 自分で書く（約15分）→ PR → Claude がレビュー → マージ
-```
+| もの | 使うもの |
+|---|---|
+| 言語 | Java 21 |
+| フレームワーク | Spring Boot |
+| ビルド | Gradle（Groovy DSL） |
+| DB | SQL を直接書く（MyBatis か JdbcTemplate） |
+| テスト | JUnit 5 |
 
-- 進め方：[docs/roadmap.md](docs/roadmap.md)
-- Claude へのルール：[CLAUDE.md](CLAUDE.md)
-- 動かす場所の記録：[ServerStudy](https://github.com/hiromuota166/ServerStudy)
+## ルール
+
+- 答え（`Code`）は 3 桁、数字の重複なし、各桁 0〜9
+- Hit：数字と位置が両方合っている
+- Blow：数字は合っているが位置が違う
