@@ -7,15 +7,17 @@
 Swift の [GameLogic.swift](https://github.com/hiromuota166/BLE_HitAndBlow/blob/main/BLE_HitAndBlow/Model/GameLogic.swift) を手本に、入力チェックと判定を Java で書く。
 サーバーでも「端末から届いた値を信じずに確かめる」ために使う。
 
-- [ ] JDK 21 と Gradle の準備、Hello World を `./gradlew run` で動かす
-- [ ] `Code` クラス：3桁かどうかのチェック（例外を投げる）
-- [ ] `Code` クラス：重複と 0〜9 の範囲のチェック
-- [ ] JUnit でテストを書く
+プロジェクトは最初から Spring Boot の形で作るが、この段階では Spring の機能は使わない（JUnit のテストだけ）。
+
+- [ ] JDK 21 を入れ、Spring Initializr でプロジェクトを作って `./gradlew test` を通す（#1）
+- [ ] `Code` クラス：3桁かどうかのチェック（例外を投げる）（#2）
+- [ ] `Code` クラス：重複と 0〜9 の範囲のチェック（#3）
+- [ ] テストを自分で考えて書く
 - [ ] Hit と Blow の判定（`record` で結果を返す）
 
 ## 2. Spring Boot で API
 
-- [ ] Spring Initializr でプロジェクトを作り、`GET /hello` を返す
+- [ ] `build.gradle` に Web を自分で足して、`GET /hello` を返す
 - [ ] JSON を返す（`record` と Jackson）
 - [ ] `POST /judge`：答えと予想を受け取って Hit / Blow を返す
 - [ ] 入力がおかしいときに 400 を返す（例外の扱い）
