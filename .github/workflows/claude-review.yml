@@ -24,7 +24,7 @@ jobs:
             REPO: ${{ github.repository }}
             PR NUMBER: ${{ github.event.pull_request.number }}
 
-            この PR は、Java を学び始めた人（iOS エンジニア、Swift は分かる）が手で書いたものです。
+            この PR は、Java を学び始めた人（iOS エンジニア、Swift も練習中）が手で書いたものです。
             CLAUDE.md の「一番大事なルール」と「レビューの仕方」に従ってレビューしてください。
 
             1. PR の本文の `Closes #N` から issue を読み、「ねらい」と「完成の条件」を確かめる

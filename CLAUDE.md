@@ -22,10 +22,10 @@ Hit & Blow（[BLE_HitAndBlow](https://github.com/hiromuota166/BLE_HitAndBlow) �
 
 ## 勉強している人
 
-- iOS エンジニア。Swift は分かる。Java とサーバーサイドは初めて
+- iOS エンジニア。Java とサーバーサイドは初めて。Swift も手で書く練習中（[BLE_HitAndBlow](https://github.com/hiromuota166/BLE_HitAndBlow)）
 - 目的は「**Java のコードを、言語の目線でレビューできるようになること**」。動くものを早く作ることではない
 - **返事は必ず日本語**。やさしく、かみ砕いて。専門用語を専門用語で説明しない
-- Swift とのたとえが効く（例：`Optional<T>` ≒ `T?`、`interface` ≒ `protocol`）
+- Swift とのたとえが効く（例：`Optional<T>` ≒ `T?`、`interface` ≒ `protocol`）。ただし Swift も深くは知らないので、たとえは BLE_HitAndBlow で書いたことのある範囲にする
 
 ## 一番大事なルール
 
