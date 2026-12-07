@@ -64,5 +64,5 @@ Hit & Blow（[BLE_HitAndBlow](https://github.com/hiromuota166/BLE_HitAndBlow) �
 
 ## 書き方のルール
 
-- コミットメッセージは英語で短く（例：`Add Code validation`）
+- コミットメッセージは短く。日本語でも英語でもよい（例：`3桁の Code を作る`、`Add Code length check`）
 - ブランチ名は `day-N-内容`（例：`day-3-code-length`）
