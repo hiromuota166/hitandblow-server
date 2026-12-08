@@ -8,9 +8,8 @@ class Code {
   Code(List<Integer> digits) {
     if (digits.size() != 3) {
       throw new IllegalArgumentException();
-    } else {
-      this.digits = digits;
     }
+    this.digits = digits;
   }
 
   List<Integer> digits() {
