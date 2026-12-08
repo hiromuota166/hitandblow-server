@@ -9,7 +9,7 @@ class Code {
     if (digits.size() != 3) {
       throw new IllegalArgumentException();
     }
-    this.digits = digits;
+    this.digits = List.copyOf(digits);
   }
 
   List<Integer> digits() {
