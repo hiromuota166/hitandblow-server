@@ -6,8 +6,9 @@ class Code {
   private final List<Integer> digits;
 
   Code(List<Integer> digits) {
-    if (digits.size() != 3) {
-      throw new IllegalArgumentException();
+    int size = digits.size();
+    if (size != 3) {
+      throw new IllegalArgumentException("%d桁ではなく3桁にしてください".formatted(size));
     }
     this.digits = List.copyOf(digits);
   }
