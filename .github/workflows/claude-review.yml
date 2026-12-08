@@ -35,7 +35,12 @@ jobs:
 
             1. PR の本文の `Closes #N` から issue を読み、「ねらい」を確かめる
             2. 差分を読む
-            3. 指摘があるときだけ、該当の行にインラインコメントで書く（多くても3つ）
-            4. 最後に PR 全体へのコメントを1つ書く。3行以内。指摘がなければ「指摘なし」とだけ書く
+            3. 前の /review で自分（author が `claude`）が付けた指摘のうち、まだ resolve されていないものを読む：
+               gh api graphql -f query='query($owner:String!,$repo:String!,$pr:Int!){repository(owner:$owner,name:$repo){pullRequest(number:$pr){reviewThreads(first:50){nodes{id isResolved isOutdated path line comments(first:1){nodes{author{login} body}}}}}}}' -F owner=${{ github.repository_owner }} -F repo=${{ github.event.repository.name }} -F pr=${{ github.event.issue.number }}
+            4. 3 の指摘のうち、今の差分で直っているものだけを resolve する（直っていないものは resolve しない。同じ指摘を書き直さない）：
+               gh api graphql -f query='mutation($id:ID!){resolveReviewThread(input:{threadId:$id}){thread{isResolved}}}' -F id=<スレッドの id>
+               人間が付けたスレッドや、resolve 以外の操作（コメントの削除・編集など）はしない
+            5. 新しい指摘があるときだけ、該当の行にインラインコメントで書く（3 で残っているものと合わせて多くても3つ）
+            6. 最後に PR 全体へのコメントを1つ書く。3行以内。resolve した数を書く。新しい指摘も残りもなければ「指摘なし」とだけ書く
           claude_args: |
-            --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh issue view:*)"
+            --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh issue view:*),Bash(gh api graphql:*)"
