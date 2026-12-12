@@ -8,7 +8,7 @@ class Code {
   static final int DIGIT_COUNT = 3;
 
   Code(List<Integer> digits) {
-    Code.digitsCheck(digits);
+    checkDigits(digits);
     this.digits = List.copyOf(digits);
   }
 
@@ -16,7 +16,7 @@ class Code {
     return digits;
   }
 
-  private static void digitsCheck(List<Integer> digits) {
+  private static void checkDigits(List<Integer> digits) {
     int size = digits.size();
     Set<Integer> kinds = Set.copyOf(digits);
     int kindsSize = kinds.size();
