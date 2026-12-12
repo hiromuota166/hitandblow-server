@@ -6,6 +6,8 @@ import java.util.Set;
 class Code {
   private final List<Integer> digits;
   static final int DIGIT_COUNT = 3;
+  static final int DIGIT_COUNT_MIN = 0;
+  static final int DIGIT_COUNT_MAX = 9;
 
   Code(List<Integer> digits) {
     checkDigits(digits);
@@ -28,7 +30,7 @@ class Code {
       throw new IllegalArgumentException("重複は許していません");
     }
     for (int digit : digits) {
-      if ( digit < 0 || 9 < digit) {
+      if ( digit < DIGIT_COUNT_MIN || DIGIT_COUNT_MAX < digit) {
         throw new IllegalArgumentException("指定できる数字は0~9です");
       }
     }
