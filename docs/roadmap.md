@@ -13,7 +13,8 @@ Swift の [GameLogic.swift](https://github.com/hiromuota166/BLE_HitAndBlow/blob/
 - [x] `Code` クラス：3桁かどうかのチェック（例外を投げる）（#2）
 - [x] `Code` クラス：重複と 0〜9 の範囲のチェック（#3）
 - [ ] テストを自分で考えて書く（#11）
-- [ ] Hit と Blow の判定（`record` で結果を返す）
+- [ ] 判定の結果を表す `GuessResult` を `record` で作る（#12）
+- [ ] Hit と Blow の判定（`GuessResult` を返す）
 
 ## 2. Spring Boot で API
 
