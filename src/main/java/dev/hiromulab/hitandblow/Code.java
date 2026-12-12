@@ -20,12 +20,13 @@ class Code {
 
   private static void checkDigits(List<Integer> digits) {
     int size = digits.size();
-    Set<Integer> kinds = Set.copyOf(digits);
-    int kindsSize = kinds.size();
-
     if (size != DIGIT_COUNT) {
       throw new IllegalArgumentException("%d桁ではなく%d桁にしてください".formatted(size, DIGIT_COUNT));
     }
+
+    Set<Integer> kinds = Set.copyOf(digits);
+    int kindsSize = kinds.size();
+
     if (kindsSize != DIGIT_COUNT) {
       throw new IllegalArgumentException("重複は許していません");
     }
