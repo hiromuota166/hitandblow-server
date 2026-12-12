@@ -9,10 +9,10 @@ Swift の [GameLogic.swift](https://github.com/hiromuota166/BLE_HitAndBlow/blob/
 
 プロジェクトは最初から Spring Boot の形で作るが、この段階では Spring の機能は使わない（JUnit のテストだけ）。
 
-- [ ] JDK 21 を入れ、Spring Initializr でプロジェクトを作って `./gradlew test` を通す（#1）
-- [ ] `Code` クラス：3桁かどうかのチェック（例外を投げる）（#2）
-- [ ] `Code` クラス：重複と 0〜9 の範囲のチェック（#3）
-- [ ] テストを自分で考えて書く
+- [x] JDK 21 を入れ、Spring Initializr でプロジェクトを作って `./gradlew test` を通す（#1）
+- [x] `Code` クラス：3桁かどうかのチェック（例外を投げる）（#2）
+- [x] `Code` クラス：重複と 0〜9 の範囲のチェック（#3）
+- [ ] テストを自分で考えて書く（#11）
 - [ ] Hit と Blow の判定（`record` で結果を返す）
 
 ## 2. Spring Boot で API
@@ -43,3 +43,8 @@ Swift の [GameLogic.swift](https://github.com/hiromuota166/BLE_HitAndBlow/blob/
 ## 苦手メモ
 
 レビューで分かった「あやしい所」をここに1行ずつ足す。次の issue で復習に使う。
+
+- `throw` のあとの `else` は要らない。ダメな条件を上から縦に並べる（#2、#3）
+- メソッドの名前は動詞から始める（`digitsCheck` → `checkDigits`）（#3）
+- `0`・`9` のような数をそのまま書かず、`static final` の定数にする（#3）
+- 変数は、使う場所の近くで作る（#3）
