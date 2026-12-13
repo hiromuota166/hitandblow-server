@@ -12,14 +12,14 @@ Swift の [GameLogic.swift](https://github.com/hiromuota166/BLE_HitAndBlow/blob/
 - [x] JDK 21 を入れ、Spring Initializr でプロジェクトを作って `./gradlew test` を通す（#1）
 - [x] `Code` クラス：3桁かどうかのチェック（例外を投げる）（#2）
 - [x] `Code` クラス：重複と 0〜9 の範囲のチェック（#3）
-- [ ] テストを自分で考えて書く（#11）
-- [ ] 判定の結果を表す `GuessResult` を `record` で作る（#12）
+- [x] テストを自分で考えて書く（#11）
+- [x] 判定の結果を表す `GuessResult` を `record` で作る（#12）
 - [ ] Hit と Blow の判定（`GuessResult` を返す）（#13）
 
 ## 2. Spring Boot で API
 
-- [ ] `build.gradle` に Web を自分で足して、`GET /hello` を返す
-- [ ] JSON を返す（`record` と Jackson）
+- [ ] `build.gradle` に Web を自分で足して、`GET /hello` を返す（#17）
+- [ ] JSON を返す（`record` と Jackson）（#18）
 - [ ] `POST /judge`：答えと予想を受け取って Hit / Blow を返す
 - [ ] 入力がおかしいときに 400 を返す（例外の扱い）
 
